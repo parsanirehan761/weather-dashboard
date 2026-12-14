@@ -1,4 +1,5 @@
-<p align="center"><img src="public/icon.svg" width="96" alt="App icon" /></p>
+<p align="center"><img src="<img width="1200" height="1281" alt="desk" src="https://github.com/user-attachments/assets/89775774-de69-4d6a-b40a-a3b0a1bc405b" />
+" width="96" alt="App icon" /></p>
 
 <h1 align="center">Live Weather Dashboard</h1>
 
@@ -222,3 +223,7 @@ Weather data by [Open-Meteo](https://open-meteo.com/).
 
 ## dashbord
 <img width="1200" height="1281" alt="desk" src="https://github.com/user-attachments/assets/f75e54f1-1044-4123-b7c8-4dbca30f9441" />
+
+
+## app download in your android
+<img width="668" height="449" alt="image" src="https://github.com/user-attachments/assets/9ca2df9d-263a-4a0c-8136-ad39db49c4ce" />
